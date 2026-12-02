@@ -107,7 +107,7 @@ ai-usagebar settings apply   # JSON patch on stdin, validated, written atomicall
 - [Configuration reference](docs/configuration.md)
 - [Provider endpoints](docs/vendor-endpoints.md)
 - [OpenRouter and DeepSeek accounts](docs/openrouter-accounts.md)
-- [Development guide](DEVELOPMENT.md)
+- [Development guide](docs/development.md)
 - [Contributing](CONTRIBUTING.md)
 
 ## License

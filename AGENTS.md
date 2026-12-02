@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Working notes for an AI agent in this repository. The full text these rules came from is
-`docs/agent-notes.md`; the commands are in `DEVELOPMENT.md`.
+`docs/agent-notes.md`; the commands are in `docs/development.md`.
 
 ## Product
 
