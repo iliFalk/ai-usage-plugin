@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Working notes for an AI agent in this repository. The full text these rules came from is
-`docs/AGENT-NOTES.md`; the commands are in `DEVELOPMENT.md`.
+`docs/agent-notes.md`; the commands are in `DEVELOPMENT.md`.
 
 ## Product
 
@@ -35,4 +35,4 @@ Never `cat` a file that may hold a key, never a loose `env | grep`, and let `set
 ## Before a commit
 
 `cargo fmt --check`, `cargo clippy -D warnings`, `cargo test`, `make plugin-test`. Release steps and
-the tag rules: `docs/AGENT-NOTES.md` §Release checklist.
+the tag rules: `docs/agent-notes.md` §Release checklist.

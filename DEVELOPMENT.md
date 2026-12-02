@@ -3,7 +3,7 @@
 Build and test `ai-usagebar` from a checkout. For the pre-PR gate see
 [CONTRIBUTING.md](CONTRIBUTING.md). For the invariants an agent must hold see
 [AGENTS.md](AGENTS.md); the long form with the release checklist is
-[docs/AGENT-NOTES.md](docs/AGENT-NOTES.md).
+[docs/agent-notes.md](docs/agent-notes.md).
 
 - [Prerequisites](#prerequisites)
 - [Build](#build)
