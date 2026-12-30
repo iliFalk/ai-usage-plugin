@@ -59,18 +59,18 @@ jobs:
         uses: bnjbvr/cargo-machete@431e75731b681a69a4cfdeb1315b505778bb5c70 # v0.10.1
 
   msrv:
-    name: test (rust 1.90, ubuntu-latest)
+    name: test (rust 1.95, ubuntu-latest)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: dtolnay/rust-toolchain@4cda84d5c5c54efe2404f9d843567869ab1699d4 # 1.90.0
+      - uses: dtolnay/rust-toolchain@4cda84d5c5c54efe2404f9d843567869ab1699d4 # 1.95.0
         with:
-          toolchain: 1.90.0
+          toolchain: 1.95.0
 
       - uses: Swatinem/rust-cache@40880b8e0c0c94957362ab1608d2c2b424e2f026 # v2
         with:
-          key: msrv-1.90.0
+          key: msrv-1.95.0
 
       - name: Check declared minimum Rust version
         run: cargo check --all-targets --locked
