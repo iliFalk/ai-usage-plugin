@@ -2,7 +2,7 @@
 name = "ai-usagebar"
 version = "1.45.0"
 edition = "2024"
-rust-version = "1.90"
+rust-version = "1.95"
 license = "MIT"
 description = "Data source for the Omarchy AI Usage panel: quota and balance for OpenCode Go, DeepSeek and OpenRouter"
 authors = ["Ilja <ilja@falknest.net>"]

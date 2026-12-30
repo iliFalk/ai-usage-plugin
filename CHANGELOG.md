@@ -21,6 +21,10 @@
 
 ### Changed
 
+- **The minimum supported Rust version is now 1.95.** tokio 1.55 requires
+  parking_lot 0.13, which declares rustc 1.95, so the declared minimum in
+  `Cargo.toml`, the MSRV job in CI and the prerequisites in
+  `docs/development.md` move from 1.90 to 1.95.
 - **This fork carries its own identity.** The Omarchy plugin id is now
   `iljafalk.ai-usage`, the repository, homepage, documentation and every
   install command point at `https://github.com/iliFalk/ai-usage-plugin`, the AUR
