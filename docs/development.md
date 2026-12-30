@@ -17,7 +17,7 @@ Build and test `ai-usagebar` from a checkout. For the pre-PR gate see
 
 | Tool | Version | Notes |
 |---|---|---|
-| Rust / Cargo | **1.90+** (MSRV) | [rustup](https://rustup.rs/) |
+| Rust / Cargo | **1.95+** (MSRV) | [rustup](https://rustup.rs/) |
 | Node.js | 18+ | the Omarchy panel's contract tests (`make plugin-test`) |
 | Git | any | |
 
